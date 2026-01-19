@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daftar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>Daftar Siswa</h1>
+    <a href="tambah.html" class="button">Tambah Siswa</a>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Nama Lengkap</th>
+          <th>Jenis Kelamin</th>
+          <th>Tanggal Lahir</th>
+          <th>Agama</th>
+          <th>Nomor Telepon</th>
+          <th>Hobi</th>
+          <th>Cita-cita</th>
+          <th>Alamat</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+
+      <tbody id="tabelData">
+      </tbody>
+    </table>
+  </div>
+
+  <script type="module">
+    import { tampilkanDaftar } from './main.js'
+    tampilkanDaftar()
+  </script>
+</body>
+</html>
